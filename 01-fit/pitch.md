@@ -26,7 +26,7 @@ The credit committee makes its decision. If approved, the committee secretary re
 
 ## 3. A rough system sketch
 
-The client emails the relationship manager with a credit request and supporting documents. -> The relationship manager passes the request to the onboarding desk. -> The onboarding desk manually checks several sources such as Atlas, Ledger, Vault, Screen and Emails and meeting notes. -> The onboarding desk consolidates the information into a draft credit memo. -> Compliance reviews the file. Any gaps result in the file being returned to the onboarding desk for correction and resubmission. -> The relationship manager writes the recommendation and signs the credit memo. -> The committee reviews the completed pack and makes a decision. The committee secretary records the decision in Memo. -> Following recorded approval, the onboarding desk updates the facility in Ledger.
+The client emails the relationship manager with a credit request and supporting documents. -> AI reads the credit request and documents and checks the information against systems such as Atlas, Ledger, Vault, Screen and Emails and meeting notes. -> AI consolidates the information into a draft credit memo and sends to compliance -> Compliance reviews the file. Any gaps result in the file being returned to the AI for additional checks -> The relationship manager writes the recommendation and signs the credit memo. -> The committee reviews the completed pack and makes a decision. The committee secretary records the decision in Memo. -> Following recorded approval, AI updates the facility in Ledger.
 
 ## 4. How we will know it works
 
